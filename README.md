@@ -6,10 +6,10 @@ Binary classification project that predicts machine failure (`target`) from sens
 
 | Path | Description |
 |---|---|
-| `u321205.ipynb` | Main notebook: EDA, preprocessing pipelines, cross-validation, hyperparameter tuning, final model and submission |
-| `Dataset/train.csv` | Training data: 3,600 rows, 27 columns (including `target`) |
-| `Dataset/test.csv` | Test data: 2,400 rows, 26 columns (no `target`) |
-| `Final_submission.csv` | Final predictions (`sample_id`, `prediction` = predicted probability of failure) |
+| `Predictive_Maintenance/u321205.ipynb` | Main notebook: EDA, preprocessing pipelines, cross-validation, hyperparameter tuning, final model and submission |
+| `Predictive_Maintenance/Dataset/train.csv` | Training data: 3,600 rows, 27 columns (including `target`) |
+| `Predictive_Maintenance/Dataset/test.csv` | Test data: 2,400 rows, 26 columns (no `target`) |
+| `Predictive_Maintenance/Final_submission.csv` | Final predictions (`sample_id`, `prediction` = predicted probability of failure) |
 
 ## Data
 
@@ -54,7 +54,8 @@ Logistic Regression (`C=10`, `class_weight=None`, `max_iter=1000`) with median i
 
 ```bash
 pip install pandas numpy scikit-learn jupyter
+cd Predictive_Maintenance
 jupyter notebook u321205.ipynb
 ```
 
-The notebook reads the data from `Dataset/train.csv` and `Dataset/test.csv` (relative paths), so run it from the repository root.
+The notebook reads the data from `Dataset/train.csv` and `Dataset/test.csv` (relative paths), so run it from inside the `Predictive_Maintenance/` folder.
